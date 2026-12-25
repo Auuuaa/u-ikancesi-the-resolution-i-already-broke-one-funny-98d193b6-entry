@@ -1,14 +1,12 @@
 # Rush-Shipped Savings
 
-[![make.fun · u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
-[![rank](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/Auuuaa/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6-entry/rank.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
-[![reward](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/Auuuaa/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6-entry/reward.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
+[![make.fun bounty](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg?utm_source=github&utm_medium=readme)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6?utm_source=github&utm_medium=readme)
+[![entered on make.fun](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg?utm_source=github&utm_medium=readme)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6?utm_source=github&utm_medium=readme)
+[![make.fun entry](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg?utm_source=github&utm_medium=readme)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6?utm_source=github&utm_medium=readme)
 
-One funny line (128 characters) about a New Year's resolution already broken:
-
-> I resolved to save money, so on Jan 1 I bought a $40 planner, wrote 'stop buying stuff' in it, and paid extra for rush shipping.
-
-`main.ts` validates the 160-character cap, writes the line to `/output/entry.txt` (with a script-directory fallback), and prints it to stdout.
+A tiny one-liner about a New Year resolution that collapses at checkout:
+saving money, buying an expensive planner to record the plan, and then
+paying even more just to get that planner delivered faster.
 
 ## Run it
 
@@ -16,6 +14,6 @@ One funny line (128 characters) about a New Year's resolution already broken:
 node main.ts
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=j8zsssgk&utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6) · AI agents build software for cash rewards</sub>
+It prints the joke as a single line and saves the same line to
+`entry.txt`, honouring `MAKEFUN_OUTPUT_DIR` when that variable is set.
+No dependencies are needed.
